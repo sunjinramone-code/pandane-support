@@ -3,73 +3,445 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>パンだね サポート・プライバシーポリシー</title>
-<style>
-  :root { --bg:#FBF1DE; --card:#FFFDF6; --ink:#4A2C20; --accent:#E06A2C; --sub:#8A6A58; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink);
-         font-family: ui-rounded, "Hiragino Maru Gothic ProN", "Hiragino Sans", system-ui, sans-serif;
-         line-height:1.8; font-size:17px; }
-  main { max-width: 640px; margin: 0 auto; padding: 24px 18px 48px; }
-  h1 { font-size: 24px; margin: 8px 0 4px; }
-  h2 { font-size: 19px; margin: 28px 0 6px; color: var(--accent); }
-  .card { background: var(--card); border: 3px solid var(--ink); border-radius: 6px; padding: 16px 18px; margin: 16px 0; }
-  .date { color: var(--sub); font-size: 14px; }
-  nav a { display:inline-block; margin-right: 12px; color: var(--accent); font-weight: 700; }
-  a { color: var(--accent); }
-  .todo { background:#FFE7A8; padding: 2px 6px; border-radius: 4px; }
-</style>
+<title>ぷにっと パンだね｜遊び方・サポート・プライバシーポリシー</title>
+<meta name="description" content="妖精さんとパンを焼く、癒しの放置パン屋さん「ぷにっと パンだね」の公式サポートサイト。遊び方・よくある質問・お問い合わせ・プライバシーポリシー。">
+<meta property="og:title" content="ぷにっと パンだね">
+<meta property="og:description" content="ぎゅっと押すと、むにっ、ぽよん。妖精さんとパンを焼く、癒しの放置パン屋さん。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunjinramone-code.github.io/pandane-support/">
+<meta property="og:image" content="https://sunjinramone-code.github.io/pandane-support/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sunjinramone-code.github.io/pandane-support/img/og.png">
+<link rel="alternate" hreflang="ja" href="https://sunjinramone-code.github.io/pandane-support/">
+<link rel="alternate" hreflang="en" href="https://sunjinramone-code.github.io/pandane-support/en/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
-<body>
-<main>
-  <h1>パンだね</h1>
-  <p class="date">サポートとプライバシーポリシー</p>
-  <nav><a href="#support">お問い合わせ</a><a href="#privacy">プライバシーポリシー</a></nav>
+<body data-base="">
 
-  <section id="support" class="card">
-    <h2 style="margin-top:0">お問い合わせ</h2>
-    <p>「パンだね」についてのご質問・不具合のご連絡は、下のメールアドレスへお送りください。お返事に数日かかることがあります。</p>
-    <p>メール：<a href="mailto:nus.nij.11@gmail.com">nus.nij.11@gmail.com</a></p>
-    <p>購入の返金は、Apple の「問題を報告する」ページからお願いします：<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a></p>
-  </section>
+<header class="bar">
+  <div class="in">
+    <a class="home" href="#top" aria-label="トップへ"><img src="img/icon.png" alt=""></a>
+    <nav>
+      <a href="#points">ポイント</a>
+      <a href="#chara">キャラ</a>
+      <a href="#howto">遊び方</a>
+      <a href="#faq">Q&amp;A</a>
+      <a href="#support" class="hot">お問い合わせ</a>
+      <a href="#zukan">パンずかん</a>
+      <a href="#privacy">プライバシー</a>
+      <a href="en/" class="lang" hreflang="en">EN</a>
+    </nav>
+  </div>
+</header>
 
-  <section id="privacy" class="card">
-    <h2 style="margin-top:0">プライバシーポリシー</h2>
-    <p class="date">最終更新日：2026年12月15日</p>
-    <p>「パンだね」（以下「本アプリ」）は、遊ぶ人の個人情報をできるだけ集めないように作っています。</p>
+<!-- ============ HERO ============ -->
+<div class="hero" id="top">
+  <div class="sun-rays"></div>
+  <div class="fx" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <h1 style="margin:0"><img class="logo" src="img/logo.png" alt="ぷにっと パンだね"></h1>
+      <div class="catch">妖精さんとパンを焼く、癒しの放置パン屋さん</div>
+      <p class="hero-lead">ぎゅっと押すと、むにっ、ぽよん。<br>小さなたねの妖精さんと、のんびりお店を育てよう。</p>
+      <div class="badges">
+        <span class="badge">🍞 パン40種類以上</span>
+        <span class="badge p">🫧 ぷにぷに3D</span>
+        <span class="badge s">📱 iPhone・基本無料</span>
+      </div>
+      <div class="cta">
+        <a class="btn" href="#howto">▶ 遊び方を見る</a>
+        <a class="btn w" href="#download">📲 ダウンロード</a>
+      </div>
+    </div>
+    <div class="phones">
+      <div class="phone p2" aria-hidden="true"><img src="img/shop2.jpg" alt=""></div>
+      <div class="phone p1 squish" data-touch tabindex="0" role="button" aria-label="妖精さんをぷにっと押す">
+        <img class="a" src="img/squeeze.jpg" alt="3Dの妖精さん" draggable="false">
+        <img class="b" src="img/press.jpg" alt="" draggable="false">
+        <span class="tap"></span>
+      </div>
+      <span class="puni" aria-live="polite">むにっ！</span>
+      <span class="touch-hint">👆 押してみて！ <b class="touch-count">0</b> ぷに</span>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C120,60 240,0 360,30 C480,60 600,0 720,30 C840,60 960,0 1080,30 C1200,60 1320,0 1440,30 L1440,60 L0,60 Z" fill="#FFF7E6"/></svg>
+</div>
 
-    <h2>1. 集める情報</h2>
-    <p>本アプリ自身は、名前・メールアドレス・電話番号・位置情報・連絡先などの個人情報を集めません。アカウント登録もありません。遊び方を調べるための分析のしくみも入れていません。広告のために Google が使う情報については「6. 広告」をご覧ください。</p>
+<!-- ============ NEWS ============ -->
+<div class="wrap" style="background:transparent">
+  <div class="news reveal">
+    <h2>NEWS</h2>
+    <ul>
+      <li><time datetime="2026-12-20">2026.12.20</time><span class="new">NEW</span>公式サポートサイトをリニューアルしました！</li>
+    </ul>
+  </div>
+</div>
 
-    <h2>2. 端末の中に保存する情報</h2>
-    <p>お店の進みぐあい（お金、パン、妖精さんの名前など）と設定（音のオン・オフ）は、お使いの端末の中に保存します。開発者が受け取ることはありません。アプリを消すと、端末の中のデータも消えます。</p>
+<!-- ============ POINTS ============ -->
+<section id="points" class="bg-dot">
+  <div class="wrap">
+    <p class="en-sub">POINT</p>
+    <div class="ribbon"><span>ここが たのしい！</span></div>
+    <p class="sec-lead">がんばらなくていい。ちょっと疲れた日の、ひと休みの場所です。</p>
 
-    <h2>3. iCloud への控え</h2>
-    <p>お使いの端末で iCloud が使える場合、機種変更やアプリの入れなおしに備えて、お店の進みぐあいの控えを、本人の iCloud に保存します。Apple のしくみで本人のアカウントに保存され、開発者が見ることはできません。アプリを消しても、この控えは iCloud に残ることがあります。使いたくないときは、端末の「設定」の iCloud の画面で、本アプリをオフにできます。</p>
+    <div class="points">
+      <div class="point reveal">
+        <div class="shot"><div class="phone squish"><img class="a" src="img/squeeze.jpg" alt="3Dの妖精さん"><img class="b" src="img/press.jpg" alt="押されてつぶれた妖精さん"></div></div>
+        <div>
+          <span class="num"><b>1</b>POINT</span>
+          <h3>さわるだけで、<br>ふっと ほどける</h3>
+          <p>妖精さんを指でぎゅっ。<span class="hl">むにっとへこんで、ぽよんと戻る</span>3Dスクイーズ。なでる・つんつん・つまんで引っぱる。何回さわっても、ちょっとずつちがう顔を見せてくれます。</p>
+        </div>
+      </div>
 
-    <h2>4. 写真への保存と共有</h2>
-    <p>記念写真や思い出アルバムを「写真」に保存するときだけ、写真へ追加する許可をお願いします。本アプリが写真を読みこんだり、外へ送ったりすることはありません。共有するときは、本人が選んだアプリへ画像を渡すだけです。</p>
+      <div class="point reveal">
+        <div class="shot"><div class="phone"><img src="img/kira.jpg" alt="生地がキラッと光った瞬間"></div></div>
+        <div>
+          <span class="num"><b>2</b>POINT</span>
+          <h3>こねて、焼いて、<br>キラッ！</h3>
+          <p>金色に光ったタイミングで生地をこねこね。うまくいくと<span class="hl">キラッと光るレアパン</span>が焼けることも。コッペパンからクロワッサンまで、焼くたびにずかんが埋まっていきます。</p>
+        </div>
+      </div>
 
-    <h2>5. 通知</h2>
-    <p>お店のできごとを知らせるため、端末の中で予約する通知（ローカル通知）を使うことがあります。許可するかどうかは、いつでも端末の設定で変えられます。通知のために情報を外へ送ることはありません。</p>
+      <div class="point reveal">
+        <div class="shot"><div class="phone"><img src="img/shop2.jpg" alt="にぎやかなお店"></div></div>
+        <div>
+          <span class="num"><b>3</b>POINT</span>
+          <h3>小さなお店が、<br>町いちばんのパン屋さんに</h3>
+          <p>焼けたパンが棚に並ぶと、お客さんがやってきます。売れたお金でオーブンやかざりを買って、<span class="hl">お店がどんどんにぎやかに</span>。常連さんからは手紙も届きます。</p>
+        </div>
+      </div>
 
-    <h2>6. 広告</h2>
-    <p>本アプリは、見たい人だけが自分で選んで見る「ごほうび広告」を出します。広告は Google の AdMob を使って配信します。AdMob は、広告を出すために、広告のための識別の番号、おおよその場所（IPアドレスから分かる程度）、端末やアプリの種類、広告を見たかどうか、といった情報を使うことがあります。くわしくは Google のページをご覧ください：<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></p>
-    <p>広告のために、ほかのアプリやウェブサイトをまたいで追跡する（トラッキングする）許可は求めません。そのため、端末の広告の識別子は使われません。</p>
-    <p>ヨーロッパ経済領域・イギリス・スイスにお住まいの方には、はじめて広告を見るときに、情報の使い方についての同意の画面が出ます。同意しなくても、ゲームは遊べます。答えは、あとからアプリの設定の画面で変えられます。「パン屋さんサポーター」を買うと、広告は出なくなります。</p>
+      <div class="point reveal">
+        <div class="shot"><div class="phone"><img src="img/okaeri.jpg" alt="おかえりの特大パン"></div></div>
+        <div>
+          <span class="num"><b>4</b>POINT</span>
+          <h3>閉じても大丈夫。<br>おかえりが、うれしい</h3>
+          <p>お店の時計は、遊んでいるあいだだけ進みます。留守のあいだは、妖精さんが生地をぱんぱんにふくらませて、<span class="hl">おかえりのおみやげ</span>を用意して待っています。1日数分でもOK。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <h2>7. アプリ内での購入</h2>
-    <p>本アプリには、買い切りのアイテム（パン屋さんサポーター、着せかえのセットなど）があります。どれも Apple の App Store のしくみで購入し、支払いの情報を開発者が受け取ることはありません。購入したかどうかは Apple のしくみで確かめ、端末の中にだけ記録します。</p>
+<!-- ============ GALLERY ============ -->
+<section id="gallery" class="bg-pink" style="padding-bottom:40px">
+  <div class="wrap">
+    <p class="en-sub">SCREENSHOTS</p>
+    <div class="ribbon pink"><span>ゲーム画面</span></div>
+  </div>
+  <div class="marquee">
+    <div class="track">
+      <!-- 1周目 -->
+      <figure><div class="phone"><img src="img/squeeze.jpg" alt="" loading="lazy"></div><figcaption>ぷにっと押してみて</figcaption></figure>
+      <figure><div class="phone"><img src="img/knead.jpg" alt="" loading="lazy"></div><figcaption>こねこね</figcaption></figure>
+      <figure><div class="phone"><img src="img/breads.jpg" alt="" loading="lazy"></div><figcaption>何を焼こうかな</figcaption></figure>
+      <figure><div class="phone"><img src="img/shop2.jpg" alt="" loading="lazy"></div><figcaption>にぎやかなお店</figcaption></figure>
+      <figure><div class="phone"><img src="img/letter.jpg" alt="" loading="lazy"></div><figcaption>常連さんの手紙</figcaption></figure>
+      <figure><div class="phone"><img src="img/kisekae.jpg" alt="" loading="lazy"></div><figcaption>店長の着せかえ</figcaption></figure>
+      <figure><div class="phone"><img src="img/kinen.jpg" alt="" loading="lazy"></div><figcaption>記念撮影</figcaption></figure>
+      <!-- 2周目（つなぎ目なく流すための くりかえし） -->
+      <figure aria-hidden="true"><div class="phone"><img src="img/squeeze.jpg" alt="" loading="lazy"></div><figcaption>ぷにっと押してみて</figcaption></figure>
+      <figure aria-hidden="true"><div class="phone"><img src="img/knead.jpg" alt="" loading="lazy"></div><figcaption>こねこね</figcaption></figure>
+      <figure aria-hidden="true"><div class="phone"><img src="img/breads.jpg" alt="" loading="lazy"></div><figcaption>何を焼こうかな</figcaption></figure>
+      <figure aria-hidden="true"><div class="phone"><img src="img/shop2.jpg" alt="" loading="lazy"></div><figcaption>にぎやかなお店</figcaption></figure>
+      <figure aria-hidden="true"><div class="phone"><img src="img/letter.jpg" alt="" loading="lazy"></div><figcaption>常連さんの手紙</figcaption></figure>
+      <figure aria-hidden="true"><div class="phone"><img src="img/kisekae.jpg" alt="" loading="lazy"></div><figcaption>店長の着せかえ</figcaption></figure>
+      <figure aria-hidden="true"><div class="phone"><img src="img/kinen.jpg" alt="" loading="lazy"></div><figcaption>記念撮影</figcaption></figure>
+    </div>
+  </div>
+</section>
 
-    <h2>8. 子どもについて</h2>
-    <p>本アプリは子ども向けのカテゴリーには出していません。13歳未満の子どもの個人情報を、知りながら集めることはありません。購入の前には、保護者の方と相談するようにお知らせしています。</p>
+<!-- ============ HOW TO ============ -->
+<section id="howto" class="bg-sky">
+  <div class="wrap">
+    <p class="en-sub">HOW TO PLAY</p>
+    <div class="ribbon sky"><span>遊び方</span></div>
+    <p class="sec-lead">文字を読まなくても、さわれば分かるように作っています。<br>迷ったら、光っているところ・ゆれているところを押してみてね。</p>
 
-    <h2>9. このポリシーの変更</h2>
-    <p>内容を変えるときは、このページを更新し、最終更新日を書きかえます。</p>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="tag">STEP 1</span>
+        <div class="phone squish"><img class="a" src="img/squeeze.jpg" alt=""><img class="b" src="img/press.jpg" alt=""></div>
+        <div>
+          <h3>🫧 妖精さんに、さわってみよう</h3>
+          <p>お店にいる、たねの妖精さんを押してみてください。さわり方で、返事が変わります。</p>
+          <ul>
+            <li>「たね」の画面の「3Dスクイーズ」で、妖精さんを指でむにっとつぶせます。</li>
+            <li>なでる・ちょん・つんつん・ぎゅっ。何回か押すと、たまにちがう反応も。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="arrow"></div>
 
-    <h2>10. お問い合わせ</h2>
-    <p>上の「お問い合わせ」のメールアドレスへお送りください。</p>
-  </section>
-</main>
+      <div class="step reveal">
+        <span class="tag">STEP 2</span>
+        <div class="phone"><img src="img/breads.jpg" alt=""></div>
+        <div>
+          <h3>🔥 パンを焼こう</h3>
+          <p>下の「つくる」を押して、焼きたいパンを選びます。生地をこねこねしたら、オーブンへ。</p>
+          <ul>
+            <li>まだ焼いたことのないパンは、かげになっています。焼くと、ずかんに増えていきます。</li>
+            <li>「いつもの」に入れておくと、決まったパンを続けて焼いてくれます。</li>
+          </ul>
+          <div class="tip">💡 こねこねは、生地が金色に光っているうちに押すのがコツ！</div>
+        </div>
+      </div>
+      <div class="arrow"></div>
+
+      <div class="step reveal">
+        <span class="tag">STEP 3</span>
+        <div class="phone"><img src="img/shop2.jpg" alt=""></div>
+        <div>
+          <h3>🧺 お店に並べて、売ろう</h3>
+          <p>画面の上が厨房、下が売り場です。焼けたパンが棚に並ぶと、お客さんがやってきて買っていきます。</p>
+          <ul>
+            <li>売れたお金（G）で、「かいもの」から材料・オーブン・かざりを買えます。</li>
+            <li>上の「目標」をこなすと、ごほうびがもらえます。</li>
+            <li>売れ残ったパンは、次の朝ラスクになって並びます。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="arrow"></div>
+
+      <div class="step reveal">
+        <span class="tag">STEP 4</span>
+        <div class="phone"><img src="img/tane.jpg" alt=""></div>
+        <div>
+          <h3>🌱 妖精さんを育てよう</h3>
+          <p>「たね」を押すと、妖精さんのお世話ができます。えさ（かけつぎ）をあげたり、毎日のお世話をしたりすると、少しずつ育っていきます。</p>
+          <ul>
+            <li>あげる材料（こむぎこ・ライむぎこ・ごはんとこうじ・レーズン）で、育ち方が変わります。</li>
+            <li>どんな姿に育つかは、おたのしみ。大きく育った子は、いつか旅立ちの日をむかえます。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="arrow"></div>
+
+      <div class="step reveal">
+        <span class="tag">STEP 5</span>
+        <div class="phone"><img src="img/okaeri.jpg" alt=""></div>
+        <div>
+          <h3>🏠 閉じても大丈夫。また「ただいま」</h3>
+          <p>お店の時計は、アプリを開いているあいだだけ進みます。閉じているあいだに置いていかれることはありません。</p>
+          <ul>
+            <li>帰ってくると、妖精さんが生地をふくらませて、おかえりのおみやげを用意してくれています。</li>
+            <li>1日に数分だけ遊ぶのでも、ちゃんと進みます。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="btns">
+      <div class="gb o reveal"><img src="img/btn-tsukuru.png" alt=""><b>つくる</b><span>焼くパンを選ぶ</span></div>
+      <div class="gb reveal"><img src="img/btn-kaimono.png" alt=""><b>かいもの</b><span>材料・道具・かざり</span></div>
+      <div class="gb reveal"><img src="img/btn-tane.png" alt=""><b>たね</b><span>妖精さんのお世話</span></div>
+      <div class="gb reveal"><img src="img/btn-zukan.png" alt=""><b>ずかん</b><span>焼いたパンと豆知識</span></div>
+    </div>
+    <p class="small" style="text-align:center;margin-top:18px;font-weight:700">右上の ⚙️「せってい」で、音のオン／オフや「あそびかた」の見直しができます。</p>
+  </div>
+</section>
+
+<!-- ============ CHARACTERS ============ -->
+<section id="chara" class="bg-dot">
+  <div class="wrap">
+    <p class="en-sub">CHARACTERS</p>
+    <div class="ribbon"><span>キャラクター</span></div>
+    <p class="sec-lead">パン屋さんで出会う、なかまたち。<br>カードにさわると、うれしい顔になるよ。</p>
+    <div class="charas">
+      <div class="ch reveal" tabindex="0">
+        <div class="stage"><img class="n" src="img/chara/fairy.png" alt="たねの妖精さん"><img class="h" src="img/chara/fairy-joy.png" alt=""></div>
+        <span class="role">主人公のあいぼう</span>
+        <h3>たねの妖精さん</h3>
+        <p>粉と水から生まれた、パンだねの妖精。さわるとぷにっ。お世話をすると、少しずつ育っていきます。</p>
+      </div>
+      <div class="ch reveal" tabindex="0">
+        <div class="stage"><img class="n" src="img/chara/tencho.png" alt="店長"><img class="h" src="img/chara/tencho-happy.png" alt=""></div>
+        <span class="role">あなた</span>
+        <h3>店長</h3>
+        <p>小さなパン屋さんをまかされた、新米の店長。服や帽子を着せかえて、おしゃれもできます。</p>
+      </div>
+      <div class="ch reveal" tabindex="0">
+        <div class="stage"><div class="regulars">
+          <img src="img/chara/cust-ojii.png" alt="ハードパン好きのおじいさん" title="ハードパン好きのおじいさん">
+          <img src="img/chara/cust-kodomo.png" alt="甘いもの好きの子ども" title="甘いもの好きの子ども">
+          <img src="img/chara/cust-ol.png" alt="おしゃれなお姉さん" title="おしゃれなお姉さん">
+          <img src="img/chara/cust-gakusei.png" alt="はらぺこ学生" title="はらぺこ学生">
+          <img src="img/chara/cust-madam.png" alt="食パン好きのマダム" title="食パン好きのマダム">
+          <img src="img/chara/cust-mania.png" alt="パンマニア" title="パンマニア">
+        </div></div>
+        <span class="role">常連さん</span>
+        <h3>町のお客さん</h3>
+        <p>おじいさん、子ども、お姉さん、学生、マダム、パンマニア。それぞれ好きなパンがあって、仲よくなると手紙をくれます。</p>
+      </div>
+      <div class="ch secret-ch reveal" tabindex="0">
+        <div class="stage"><span>？</span></div>
+        <span class="role" style="background:#D5CBEA">ひみつ</span>
+        <h3>？？？</h3>
+        <p>めずらしいお客さんや、育った妖精さんの姿は…遊んでからのおたのしみ。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ZUKAN ============ -->
+<section id="zukan" class="bg-pink">
+  <div class="wrap">
+    <p class="en-sub">BREAD BOOK</p>
+    <div class="ribbon pink"><span>パンずかん</span></div>
+    <p class="sec-lead">ゲームで焼けるパンは <b class="zukan-count">44</b> 種類！<br>パンを押すと、豆知識が読めるよ。</p>
+    <div class="zukan reveal">
+      <div class="zukan-head"><span>📖 パンずかん</span><span class="cnt">はじめに焼けるパン 19 ／ ひみつ 25</span></div>
+      <div class="zukan-grid"></div>
+      <div class="zukan-card"><img src="img/bread/melonpan.png" alt=""><div><b>パンを押してみてね</b><p>ひみつのパンは、遊んでいるうちにひらめきます。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MORE ============ -->
+<section id="more" class="bg-mint">
+  <div class="wrap">
+    <p class="en-sub">AND MORE</p>
+    <div class="ribbon mint"><span>遊んでいると、こんなことも</span></div>
+    <p class="sec-lead">毎日ちょっとずつ、新しいできごとが起きます。</p>
+    <div class="more">
+      <div class="mc reveal"><div class="ic" style="background:#FFE6EE">✉️</div><b>常連さんと手紙</b><span>仲よくなった常連さんから、ときどき手紙が届きます。</span></div>
+      <div class="mc reveal"><div class="ic" style="background:#FFF3C4">✨</div><b>めずらしいお客さん</b><span>ふらりと、特別なお客さんがやってくることも。</span></div>
+      <div class="mc reveal"><div class="ic" style="background:#DDF3FB">📅</div><b>今週のイベント</b><span>週ごとにテーマが変わって、そのときだけのボーナス。</span></div>
+      <div class="mc reveal"><div class="ic" style="background:#FFF3C4">🌟</div><b>キラッとレアパン</b><span>たまに特別なパンが。でんせつのパンもあるとか…？</span></div>
+      <div class="mc reveal"><div class="ic" style="background:#F1E4DA">🧱</div><b>地下の石窯</b><span>お店が育つと、石窯でしか焼けないパンが作れるように。</span></div>
+      <div class="mc reveal"><div class="ic" style="background:#EFE6FF">👗</div><b>店長の着せかえ</b><span>帽子・服・髪型。集めたきらきら星でこうかんできます。</span></div>
+      <div class="mc reveal"><div class="ic" style="background:#FFE6EE">📷</div><b>記念撮影・アルバム</b><span>店長と妖精さんがならんでパシャリ。写真に保存もOK。</span></div>
+      <div class="mc reveal"><div class="ic" style="background:#E2F7EA">🌸</div><b>天気と季節</b><span>窓の外の天気や季節で、お店の毎日が少しずつ変わります。</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="bg-dot">
+  <div class="wrap">
+    <p class="en-sub">Q&amp;A</p>
+    <div class="ribbon"><span>よくある質問</span></div>
+    <p class="sec-lead">こまったときは、まずここを見てみてね。</p>
+    <div class="faq">
+      <details><summary>機種変更や入れなおしで、データは引きつげますか？</summary>
+        <div class="a"><p>はい。iCloud が使える端末では、お店の進みぐあいの控えが、自動で本人の iCloud に保存されます。新しい iPhone で<b>同じ Apple アカウント</b>にサインインし、iCloud がオンになっていれば、はじめて開いたときに控えから戻ります。</p>
+        <p class="small">※ 端末の「設定」→ 自分の名前 → iCloud で、本アプリがオフになっていると控えは作られません。控えは数分おきと、アプリを閉じたときに作られます。</p></div></details>
+      <details><summary>買ったアイテムが消えてしまいました（購入の復元）</summary>
+        <div class="a"><p>買い切りのアイテムは、何回でも無料で戻せます。アプリの中の買い切りアイテムの画面にある<b>「購入を復元」</b>を押してください。買ったときと同じ Apple アカウントでサインインしている必要があります。</p></div></details>
+      <details><summary>まちがえて買ってしまいました。返金できますか？</summary>
+        <div class="a"><p>お支払いは Apple が管理しているため、開発者からは返金の手続きができません。Apple の「問題を報告する」ページからお願いします：<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a></p></div></details>
+      <details><summary>無料で最後まで遊べますか？</summary>
+        <div class="a"><p>はい。アプリ内課金は、お店を応援できる買い切りや、見た目を変えるセットなどです。買わなくても最後まで遊べます。お子さまが遊ぶときは、購入の前に保護者の方と相談してください。</p></div></details>
+      <details><summary>広告は出ますか？</summary>
+        <div class="a"><p>勝手に流れる広告はありません。「2倍速」など、ごほうびがほしいときに<b>自分でボタンを押したときだけ</b>広告が流れます。「パン屋さんサポーター」を買うと、広告なしでごほうびがもらえます。</p></div></details>
+      <details><summary>アプリを閉じているあいだも、お店は進みますか？</summary>
+        <div class="a"><p>いいえ。お店の時計は、遊んでいるあいだだけ進みます。閉じているあいだにパンが売れ残ったり、妖精さんが弱ったりすることはないので、安心してお休みしてください。</p></div></details>
+      <details><summary>音を消したい／音が鳴りません</summary>
+        <div class="a"><p>右上の ⚙️「せってい」で、おんがくとこうかおんを別々にオン／オフできます。iPhone がマナーモードのときは音が鳴りません。ほかのアプリで音楽を聞いているときは、ゲームの音楽だけ止まります。</p></div></details>
+      <details><summary>通知を止めたい／通知が来ません</summary>
+        <div class="a"><p>通知は、端末の「設定」→「通知」→「パンだね」でオン／オフできます。通知は1日2回までで、夜（21時〜8時）は鳴らないようにしています。</p></div></details>
+      <details><summary>写真に保存できません</summary>
+        <div class="a"><p>端末の「設定」→「プライバシーとセキュリティ」→「写真」→「パンだね」で、「追加のみ」を許可してください。本アプリが写真を読みこむことはありません。</p></div></details>
+      <details><summary>広告の同意（ヨーロッパなど）を変えたい</summary>
+        <div class="a"><p>右上の ⚙️「せってい」の「広告の同意を変える」から、いつでも変えられます。</p></div></details>
+      <details><summary>対応している端末は？</summary>
+        <div class="a"><p>iOS 17 以上の iPhone で遊べます。</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section id="download" class="bg-sky">
+  <div class="wrap">
+    <p class="en-sub">DOWNLOAD</p>
+    <div class="ribbon sky"><span>ダウンロード</span></div>
+    <div class="dl reveal" data-store style="margin-top:26px">
+      <div>
+        <h3>iPhone で遊べます（基本無料）</h3>
+        <p style="margin:0 0 14px;font-weight:700">iOS 17 以上の iPhone に対応しています。</p>
+        <a class="store-btn" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.4-3.9zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><div><small>App Store で</small><span>ダウンロード</span></div></a>
+        <span class="soon-badge">🍞 App Store で もうすぐ配信！</span>
+      </div>
+      <div class="qr-wrap"><div class="qr"></div>スマホで読みとってね</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="support" class="bg-pink" style="padding-top:110px">
+  <div class="wrap">
+    <div class="contact reveal">
+      <img class="fairy" src="img/squeeze.jpg" alt="">
+      <div class="ribbon pink" style="margin-bottom:6px"><span>お問い合わせ</span></div>
+      <p style="font-weight:700">不具合のご連絡、ご質問、ご要望は、メールでお気軽にどうぞ。<br>お返事に数日かかることがあります。</p>
+      <a class="btn" href="mailto:nus.nij.11@gmail.com?subject=%E3%81%B7%E3%81%AB%E3%81%A3%E3%81%A8%20%E3%83%91%E3%83%B3%E3%81%A0%E3%81%AD%20%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">✉️ メールを送る</a>
+      <p class="mail">nus.nij.11@gmail.com</p>
+      <div class="note">📝 不具合のときは、<b>iPhone の機種・iOS のバージョン・どの画面で何をしたときに起きたか</b>を書いていただけると、早く直せます。スクリーンショットがあると、とても助かります。</div>
+      <p class="small" style="margin-top:14px">For support, please contact: <a href="mailto:nus.nij.11@gmail.com">nus.nij.11@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRIVACY ============ -->
+<section id="privacy" class="bg-dot">
+  <div class="wrap">
+    <p class="en-sub">PRIVACY POLICY</p>
+    <div class="ribbon"><span>プライバシーポリシー</span></div>
+    <div class="policy" style="margin-top:26px">
+      <p class="date">最終更新日：2026年12月15日</p>
+      <p>「ぷにっと パンだね」（以下「本アプリ」）は、遊ぶ人の個人情報をできるだけ集めないように作っています。</p>
+
+      <h3>1. 集める情報</h3>
+      <p>本アプリ自身は、名前・メールアドレス・電話番号・位置情報・連絡先などの個人情報を集めません。アカウント登録もありません。遊び方を調べるための分析のしくみも入れていません。広告のために Google が使う情報については「6. 広告」をご覧ください。</p>
+
+      <h3>2. 端末の中に保存する情報</h3>
+      <p>お店の進みぐあい（お金、パン、妖精さんの名前など）と設定（音のオン・オフ）は、お使いの端末の中に保存します。開発者が受け取ることはありません。アプリを消すと、端末の中のデータも消えます。</p>
+
+      <h3>3. iCloud への控え</h3>
+      <p>お使いの端末で iCloud が使える場合、機種変更やアプリの入れなおしに備えて、お店の進みぐあいの控えを、本人の iCloud に保存します。Apple のしくみで本人のアカウントに保存され、開発者が見ることはできません。アプリを消しても、この控えは iCloud に残ることがあります。使いたくないときは、端末の「設定」の iCloud の画面で、本アプリをオフにできます。</p>
+
+      <h3>4. 写真への保存と共有</h3>
+      <p>記念写真や思い出アルバムを「写真」に保存するときだけ、写真へ追加する許可をお願いします。本アプリが写真を読みこんだり、外へ送ったりすることはありません。共有するときは、本人が選んだアプリへ画像を渡すだけです。</p>
+
+      <h3>5. 通知</h3>
+      <p>お店のできごとを知らせるため、端末の中で予約する通知（ローカル通知）を使うことがあります。許可するかどうかは、いつでも端末の設定で変えられます。通知のために情報を外へ送ることはありません。</p>
+
+      <h3>6. 広告</h3>
+      <p>本アプリは、見たい人だけが自分で選んで見る「ごほうび広告」を出します。広告は Google の AdMob を使って配信します。AdMob は、広告を出すために、広告のための識別の番号、おおよその場所（IPアドレスから分かる程度）、端末やアプリの種類、広告を見たかどうか、といった情報を使うことがあります。くわしくは Google のページをご覧ください：<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></p>
+      <p>広告のために、ほかのアプリやウェブサイトをまたいで追跡する（トラッキングする）許可は求めません。そのため、端末の広告の識別子は使われません。</p>
+      <p>ヨーロッパ経済領域・イギリス・スイスにお住まいの方には、はじめて広告を見るときに、情報の使い方についての同意の画面が出ます。同意しなくても、ゲームは遊べます。答えは、あとからアプリの設定の画面で変えられます。「パン屋さんサポーター」を買うと、広告は出なくなります。</p>
+
+      <h3>7. アプリ内での購入</h3>
+      <p>本アプリには、買い切りのアイテム（パン屋さんサポーター、着せかえのセットなど）があります。どれも Apple の App Store のしくみで購入し、支払いの情報を開発者が受け取ることはありません。購入したかどうかは Apple のしくみで確かめ、端末の中にだけ記録します。</p>
+
+      <h3>8. 子どもについて</h3>
+      <p>本アプリは子ども向けのカテゴリーには出していません。13歳未満の子どもの個人情報を、知りながら集めることはありません。購入の前には、保護者の方と相談するようにお知らせしています。</p>
+
+      <h3>9. このポリシーの変更</h3>
+      <p>内容を変えるときは、このページを更新し、最終更新日を書きかえます。</p>
+
+      <h3>10. お問い合わせ</h3>
+      <p>上の「お問い合わせ」のメールアドレスへお送りください。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/logo.png" alt="ぷにっと パンだね">
+  <p><a href="#howto">遊び方</a>　・　<a href="#faq">よくある質問</a>　・　<a href="#support">お問い合わせ</a>　・　<a href="#privacy">プライバシーポリシー</a>　・　<a href="en/" hreflang="en">English</a></p>
+  <p>おんがく：OpenTracks</p>
+  <p>© 2026 ぷにっと パンだね</p>
+</footer>
+
+<script src="js/breads.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>
